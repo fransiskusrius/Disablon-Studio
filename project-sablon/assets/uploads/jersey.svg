@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720">
+<defs><linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20242a"/><stop offset=".5" stop-color="#080a0d"/><stop offset="1" stop-color="#30343b"/></linearGradient><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5147"/><stop offset="1" stop-color="#a90014"/></linearGradient></defs>
+<rect width="900" height="720" fill="#e9e7e2"/><circle cx="450" cy="350" r="280" fill="#dedbd5"/>
+<path d="M300 135 L385 95 Q450 135 515 95 L600 135 L745 230 L675 350 L590 300 L590 610 Q450 655 310 610 L310 300 L225 350 L155 230 Z" fill="url(#fabric)" stroke="#050608" stroke-width="10"/>
+<path d="M385 95 Q450 170 515 95 L485 185 L415 185 Z" fill="#090b0e" stroke="#4d535a" stroke-width="7"/>
+<path d="M225 350 L155 230 L225 175 L300 275 L310 610 L250 590 L250 320 Z" fill="url(#red)" opacity=".95"/>
+<path d="M675 350 L745 230 L675 175 L600 275 L590 610 L650 590 L650 320 Z" fill="url(#red)" opacity=".95"/>
+<path d="M310 300 L450 360 L590 300 L590 610 Q450 655 310 610 Z" fill="#12161c"/>
+<path d="M335 300 L450 350 L565 300" fill="none" stroke="#f5f2ec" stroke-width="8" opacity=".8"/>
+<path d="M310 610 Q450 655 590 610" fill="none" stroke="#d6d2cb" stroke-width="5"/>
+<text x="450" y="430" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="900" text-anchor="middle" letter-spacing="5">YOUR TEAM</text>
+<text x="450" y="480" fill="#ff5147" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="8">CUSTOM JERSEY</text>
+<circle cx="450" cy="250" r="34" fill="none" stroke="#f5f2ec" stroke-width="5"/><text x="450" y="262" fill="#fff" font-family="Arial" font-size="30" font-weight="bold" text-anchor="middle">07</text>
+</svg>
